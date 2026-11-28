@@ -7,6 +7,3 @@
     "directory": "./public"
   }
 }
-git add .
-git commit -m "Fix Cloudflare static assets configuration"
-git push origin main
