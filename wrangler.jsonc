@@ -4,7 +4,9 @@
   "name": "safe-route-privacy",
   "compatibility_date": "2026-11-28",
   "assets": {
-    "directory": "./public",
-    "binding": "ASSETS"
+    "directory": "./public"
   }
 }
+git add .
+git commit -m "Fix Cloudflare static assets configuration"
+git push origin main
