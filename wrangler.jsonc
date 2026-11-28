@@ -1,9 +1,0 @@
-
-{
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "safe-route-privacy",
-  "compatibility_date": "2026-11-28",
-  "assets": {
-    "directory": "./public"
-  }
-}
