@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b22">
+  <meta name="description" content="Safe Route Privacy Policy — learn what information Safe Route handles and how it is protected.">
+  <title>Privacy Policy · Safe Route</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b22;
+      --panel: rgba(18, 24, 59, .78);
+      --panel-strong: rgba(21, 29, 72, .94);
+      --line: rgba(151, 171, 255, .15);
+      --text: #f4f6ff;
+      --muted: #aab4d7;
+      --blue: #39a8ff;
+      --cyan: #5ce7f2;
+      --purple: #9671ff;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    body {
+      margin: 0; min-width: 320px; color: var(--text);
+      background:
+        radial-gradient(ellipse at 85% 3%, rgba(91, 69, 218, .26), transparent 34rem),
+        radial-gradient(ellipse at 0% 32%, rgba(0, 164, 255, .16), transparent 32rem),
+        linear-gradient(180deg, #080b22 0%, #0a1030 52%, #080b22 100%);
+      font-family: "DM Sans", sans-serif; line-height: 1.7;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .18; z-index: -1;
+      background-image: radial-gradient(rgba(157, 184, 255, .42) .7px, transparent .7px);
+      background-size: 27px 27px; mask-image: linear-gradient(to bottom, black, transparent 70%);
+    }
+    a { color: #83dfff; text-decoration: none; }
+    a:hover { color: white; }
+    .shell { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20; backdrop-filter: blur(18px);
+      background: rgba(8, 11, 34, .76); border-bottom: 1px solid rgba(151,171,255,.12);
+    }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text); font: 800 17px Manrope, sans-serif; letter-spacing: -.4px; }
+    .brand img { width: 42px; height: 42px; object-fit: contain; filter: drop-shadow(0 0 12px rgba(36,160,255,.28)); }
+    .nav-right { display: flex; align-items: center; gap: 18px; color: var(--muted); font-size: 13px; }
+    .status { border: 1px solid var(--line); border-radius: 99px; padding: 7px 12px; background: rgba(255,255,255,.035); }
+    .status::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #58e6c2; margin: 0 8px 1px 0; box-shadow: 0 0 10px #58e6c2; }
+    .hero { position: relative; padding: 78px 0 54px; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 48px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #9beaff; font-size: 12px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--cyan); box-shadow: 0 0 10px var(--cyan); }
+    h1,h2,h3 { font-family: Manrope, sans-serif; }
+    h1 { margin: 18px 0 16px; font-size: clamp(42px, 5.6vw, 68px); line-height: 1.08; letter-spacing: -3px; }
+    h1 span { background: linear-gradient(95deg, #fff 10%, #9beaff 52%, #a991ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 570px; color: var(--muted); font-size: 16px; margin: 0; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .chip { border: 1px solid var(--line); border-radius: 99px; padding: 8px 13px; color: #d4dcfa; background: rgba(255,255,255,.04); font-size: 12px; }
+    .hero-art { min-height: 340px; position: relative; display: grid; place-items: center; }
+    .hero-art::before { content: ""; position: absolute; width: 290px; height: 290px; border-radius: 50%; background: #1a78ff; filter: blur(100px); opacity: .22; }
+    .hero-logo { position: relative; width: min(88%, 350px); aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 22px 50px rgba(0,115,255,.3)); }
+    .orbit { position: absolute; width: 390px; height: 170px; border: 1px solid rgba(91,231,242,.24); border-radius: 50%; transform: rotate(-27deg); }
+    .orbit.two { width: 440px; height: 210px; transform: rotate(34deg); border-color: rgba(153,119,255,.2); }
+    .content { display: grid; grid-template-columns: 265px minmax(0, 1fr); gap: 28px; align-items: start; padding: 24px 0 100px; }
+    .sidebar { position: sticky; top: 98px; padding: 20px 16px; border: 1px solid var(--line); border-radius: 20px; background: rgba(15, 21, 54, .72); backdrop-filter: blur(16px); }
+    .side-label { margin: 0 10px 12px; color: #8290bf; font-size: 10px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+    .toc { display: grid; gap: 4px; }
+    .toc a { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 10px; color: #b8c2e4; font-size: 12px; transition: .2s ease; }
+    .toc a:hover, .toc a.active { color: white; background: linear-gradient(90deg, rgba(47,151,255,.18), rgba(142,104,255,.12)); }
+    .toc-num { width: 22px; color: #6c7ba9; font-size: 10px; font-variant-numeric: tabular-nums; }
+    .policy { min-width: 0; }
+    .intro-card { padding: 25px 28px; margin-bottom: 18px; border: 1px solid rgba(92,231,242,.2); border-radius: 18px; background: linear-gradient(120deg, rgba(15,105,160,.17), rgba(105,77,205,.13)); color: #dceaff; }
+    .intro-card strong { color: white; }
+    .policy-section { padding: 27px 30px 25px; margin-bottom: 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); box-shadow: 0 12px 35px rgba(0,0,0,.1); scroll-margin-top: 100px; }
+    .section-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 13px; }
+    .section-number { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; color: #9ceeff; background: linear-gradient(145deg, rgba(36,163,255,.2), rgba(132,94,255,.18)); border: 1px solid rgba(95,196,255,.2); font: 700 12px Manrope, sans-serif; }
+    h2 { margin: 0; font-size: 19px; letter-spacing: -.45px; }
+    .policy-section p { margin: 9px 0; color: #c0c9e4; font-size: 14px; }
+    .policy-section ul { margin: 10px 0 6px; padding-left: 21px; color: #c0c9e4; font-size: 14px; }
+    .policy-section li { margin: 8px 0; padding-left: 4px; }
+    .policy-section li::marker { color: #59d9ee; }
+    .policy-section b { color: #f2f5ff; font-weight: 700; }
+    .contact-card { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 28px; border: 1px solid rgba(145,117,255,.25); border-radius: 18px; background: linear-gradient(115deg, rgba(43,112,214,.18), rgba(119,72,218,.2)); }
+    .contact-card h2 { margin-bottom: 5px; }
+    .contact-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .contact-link { flex: 0 0 auto; padding: 10px 15px; border-radius: 10px; background: linear-gradient(100deg, #197fe9, #754cf0); color: white; font-size: 13px; font-weight: 700; box-shadow: 0 8px 24px rgba(65,93,255,.22); }
+    .footer { border-top: 1px solid var(--line); padding: 26px 0 34px; color: #7f8bb5; font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .back-top { color: #a5dfff; }
+    .visual-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+    .visual-strip figure { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 16px; background: #11183d; }
+    .visual-strip img { display: block; width: 100%; height: 180px; object-fit: cover; }
+    .visual-strip figcaption { padding: 9px 12px; color: #94a2cc; font-size: 11px; }
+    @media (max-width: 850px) {
+      .hero { padding-top: 54px; }
+      .hero-grid { grid-template-columns: 1fr .7fr; gap: 16px; }
+      .hero-art { min-height: 260px; }
+      .hero-logo { width: 100%; }
+      .orbit { width: 280px; height: 130px; }
+      .orbit.two { width: 310px; height: 160px; }
+      .content { grid-template-columns: 1fr; }
+      .sidebar { position: relative; top: auto; }
+      .toc { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+    @media (max-width: 600px) {
+      .shell { width: min(100% - 30px, var(--max)); }
+      .nav { min-height: 64px; }
+      .brand { font-size: 15px; }
+      .brand img { width: 36px; height: 36px; }
+      .nav-right { font-size: 11px; }
+      .nav-right .status { padding: 6px 9px; }
+      .hero { padding: 42px 0 26px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 8px; }
+      h1 { font-size: 43px; letter-spacing: -2px; }
+      .hero-copy { font-size: 14px; }
+      .hero-art { min-height: 215px; }
+      .hero-logo { width: 205px; }
+      .orbit { width: 250px; height: 105px; }
+      .orbit.two { width: 275px; height: 125px; }
+      .content { padding-top: 14px; gap: 16px; }
+      .sidebar { padding: 15px 12px; border-radius: 15px; }
+      .toc { grid-template-columns: 1fr 1fr; }
+      .toc a { font-size: 11px; padding: 8px 6px; gap: 6px; }
+      .toc-num { width: 18px; }
+      .policy-section { padding: 21px 18px; border-radius: 15px; }
+      .policy-section p, .policy-section ul { font-size: 13px; }
+      .intro-card { padding: 19px; font-size: 13px; }
+      .section-heading { gap: 11px; }
+      h2 { font-size: 17px; }
+      .contact-card { align-items: flex-start; flex-direction: column; padding: 20px; }
+      .visual-strip { grid-template-columns: 1fr; }
+      .visual-strip img { height: 190px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#top" aria-label="Safe Route home">
+        <img src="assets/safe-route-logo.png" alt="Safe Route logo">
+        <span>SAFE ROUTE</span>
+      </a>
+      <div class="nav-right"><span class="status">Privacy &amp; Security</span></div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Your privacy matters</div>
+          <h1>Privacy, on<br><span>your route.</span></h1>
+          <p class="hero-copy">The Safe Route Privacy Policy explains what information the app and our servers handle, and what they do not.</p>
+          <div class="hero-meta">
+            <span class="chip">Effective 28 November 2026</span>
+            <span class="chip">Android application</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"></div><div class="orbit two"></div>
+          <img class="hero-logo" src="assets/safe-route-logo.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <div class="shell content">
+      <aside class="sidebar" aria-label="Privacy policy navigation">
+        <p class="side-label">On this page</p>
+        <nav class="toc">
+          <a href="#section-1"><span class="toc-num">01</span> What we do not collect</a>
+          <a href="#section-2"><span class="toc-num">02</span> What we do store</a>
+          <a href="#section-3"><span class="toc-num">03</span> On your phone</a>
+          <a href="#section-4"><span class="toc-num">04</span> How the VPN works</a>
+          <a href="#section-5"><span class="toc-num">05</span> Ads</a>
+          <a href="#section-6"><span class="toc-num">06</span> Settings file</a>
+          <a href="#section-7"><span class="toc-num">07</span> Sharing</a>
+          <a href="#section-8"><span class="toc-num">08</span> Retention &amp; deletion</a>
+          <a href="#section-9"><span class="toc-num">09</span> Children</a>
+          <a href="#section-10"><span class="toc-num">10</span> Security</a>
+          <a href="#section-11"><span class="toc-num">11</span> Changes</a>
+          <a href="#section-12"><span class="toc-num">12</span> Contact</a>
+        </nav>
+      </aside>
+
+      <article class="policy">
+        <div class="intro-card"><strong>Safe Route Privacy Policy</strong><br>
+          Effective date: 28 November 2026 · App: Safe Route (com.liamonlinestore.saferoute) <br> Provider: Liam Online Store
+          <p>Safe Route is a VPN app for Android. This policy explains what information the app and our servers handle, and what they do not. We keep it as small as we can.</p>
+        </div>
+
+        <section class="policy-section" id="section-1">
+          <div class="section-heading"><span class="section-number">01</span><h2>1. What we do not collect</h2></div>
+          <ul>
+            <li>We do not collect your name, email address, phone number, contacts, messages, photos, files or location.</li>
+            <li>We do not log the websites or apps you use, the content of your traffic, or your DNS requests.</li>
+            <li>Our servers do not store your actual IP address.</li>
+            <li>We do not read the list of apps installed on your phone.</li>
+          </ul>
+        </section>
+
+        <section class="policy-section" id="section-2">
+          <div class="section-heading"><span class="section-number">02</span><h2>2. What we do store</h2></div>
+          <ul>
+            <li><b>Random device ID.</b> When you use the free one-tap connection, our server creates a connection account linked to a random ID. This ID is not your name, phone number or hardware identifier, and it cannot be used to identify you personally.</li>
+            <li><b>Account creation date.</b> We keep a log entry with the date and time the account was created. It is kept for as long as the account is active.</li>
+          </ul>
+          <p>We store nothing else about you on our servers.</p>
+        </section>
+
+        <section class="policy-section" id="section-3">
+          <div class="section-heading"><span class="section-number">03</span><h2>3. Information that stays on your phone</h2></div>
+          <p>Settings, your remaining free time, and any keys or subscription links you add yourself (&ldquo;Own Key&rdquo; mode) are stored only on your device. We do not receive them. When you use your own key, your traffic goes to the server named in that key, which is run by whoever provided the key; their policy applies to that service. Backups are switched off for this app.</p>
+        </section>
+
+        <section class="policy-section" id="section-4">
+          <div class="section-heading"><span class="section-number">04</span><h2>4. How the VPN works</h2></div>
+          <p>Safe Route uses Android&rsquo;s VPN service. While connected, your device&rsquo;s internet traffic is sent through the VPN server. This is used only to provide the connection. The app also shows a notification while the VPN is running.</p>
+        </section>
+
+        <section class="policy-section" id="section-5">
+          <div class="section-heading"><span class="section-number">05</span><h2>5. Ads</h2></div>
+          <p>Free time is earned by watching rewarded ads provided by Google AdMob. AdMob may use your device&rsquo;s advertising ID and other device information to show and measure ads, according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>. In regions where the law requires it (such as the EEA and the UK) the app asks for your consent first, and you can change your choice later in the consent form. You can also reset or delete your advertising ID in your Android settings.</p>
+        </section>
+
+        <section class="policy-section" id="section-6">
+          <div class="section-heading"><span class="section-number">06</span><h2>6. Settings file</h2></div>
+          <p>The app downloads a small settings file from our server (for example, ad settings or a maintenance notice). This request contains no personal information beyond what any internet request contains. Our hosting provider, Cloudflare, handles these connections as infrastructure and may process IP addresses to deliver them; we do not store them.</p>
+        </section>
+
+        <section class="policy-section" id="section-7">
+          <div class="section-heading"><span class="section-number">07</span><h2>7. Sharing</h2></div>
+          <p>We do not sell your information and we do not share it with third parties, except Google AdMob as described above, and infrastructure providers (such as Cloudflare) that carry our service.</p>
+        </section>
+
+        <section class="policy-section" id="section-8">
+          <div class="section-heading"><span class="section-number">08</span><h2>8. Retention and deletion</h2></div>
+          <p>The random device ID and the account creation date are kept while your account is active. To ask us to delete them earlier, contact us using the details below, and tell us only that you want the account removed. Because the ID is random and not linked to your identity, we may ask you to open the app and send us the account reference shown there so that we can find the right record. You can also uninstall the app at any time, which removes everything stored on your phone.</p>
+        </section>
+
+        <section class="policy-section" id="section-9">
+          <div class="section-heading"><span class="section-number">09</span><h2>9. Children</h2></div>
+          <p>Safe Route is not directed to children under 13, and we do not knowingly collect information from them.</p>
+        </section>
+
+        <section class="policy-section" id="section-10">
+          <div class="section-heading"><span class="section-number">10</span><h2>10. Security</h2></div>
+          <p>Connections between the app and our servers are encrypted. No method is perfectly secure, but we limit what we store so there is very little to lose.</p>
+        </section>
+
+        <section class="policy-section" id="section-11">
+          <div class="section-heading"><span class="section-number">11</span><h2>11. Changes</h2></div>
+          <p>If we change this policy we will update the date above. If a change affects what we collect, the app will ask you again before you continue.</p>
+        </section>
+
+        <section class="policy-section" id="section-12">
+          <div class="section-heading"><span class="section-number">12</span><h2>12. Contact</h2></div>
+          <p>Liam Online Store &mdash; Telegram: <a href="https://t.me/saferoute24" target="_blank" rel="noopener noreferrer">t.me/saferoute24</a></p>
+        </section>
+
+        <div class="contact-card">
+          <div><h2>Questions about privacy?</h2><p>Contact Liam Online Store through the official Safe Route Telegram channel.</p></div>
+          <a class="contact-link" href="https://t.me/saferoute24" target="_blank" rel="noopener noreferrer">Contact support ↗</a>
+        </div>
+
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>© 2026 Liam Online Store · Safe Route</span>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    const sections = [...document.querySelectorAll('.policy-section')];
+    const links = [...document.querySelectorAll('.toc a')];
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, { rootMargin: '-20% 0px -68% 0px' });
+    sections.forEach(section => observer.observe(section));
+  </script>
+</body>
+</html>
